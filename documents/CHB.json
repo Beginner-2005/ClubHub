@@ -1,0 +1,3378 @@
+{
+  "id": "CHB",
+  "guid": "18ec28e7-0165-4fd2-b548-037432b46088",
+  "name": "Application Development Proposal",
+  "lastId": 304,
+  "createdOn": "2026-12-08T21:43:40.570Z",
+  "createdBy": {
+    "name": "T00762405",
+    "email": "t00762405@mytru.ca",
+    "company": "Thompson Rivers University"
+  },
+  "lastChangedOn": "2026-12-08T21:55:29.224Z",
+  "lastChangedBy": {
+    "name": "T00762405",
+    "email": "t00762405@mytru.ca",
+    "company": "Thompson Rivers University"
+  },
+  "data": [
+    {
+      "id": "2",
+      "guid": "029734f5-f5be-4386-9ef7-93e04fdaaf71",
+      "text": "<p>ClubHub: Application Development Proposal</p>"
+    },
+    {
+      "id": "3",
+      "guid": "41fd76f0-616b-40ad-9c9d-fac403e66da2",
+      "text": "<p>SENG-3130 Final Individual Project</p>",
+      "history": [
+        {
+          "attributesChanged": {
+            "text": "<p>SENG-3130 Final Individual Project | Fall 2026</p>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00762405@mytru.ca",
+            "name": "T00762405"
+          },
+          "changedOn": "2026-12-08T21:55:29.224Z"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "guid": "3e83bc7c-39f9-4847-89b2-f306904ebb88",
+      "text": "<p>Name: Sulav Devkota</p>"
+    },
+    {
+      "id": "5",
+      "guid": "c37df59f-480b-47b2-a141-0e845e0ade79",
+      "text": "<p>TRU ID: T00762405</p>"
+    },
+    {
+      "id": "6",
+      "guid": "8e4c76aa-6723-46d4-b878-90c6d0eec759",
+      "heading": "Project Title",
+      "children": [
+        {
+          "id": "7",
+          "guid": "c5990475-8346-40d9-bb68-95a724209181",
+          "text": "<p>The project is called ClubHub, and it is one app for everyone at a football club.</p>"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "guid": "7826349f-58f7-4cbb-974c-fe5f00d221a4",
+      "heading": "Project Description",
+      "children": [
+        {
+          "id": "9",
+          "guid": "16747f4f-48b3-4786-b732-86b1af0c7853",
+          "text": "<p>ClubHub is a team management app for football clubs, made with big clubs like Manchester United [1] in mind.</p>"
+        },
+        {
+          "id": "10",
+          "guid": "3f1689c1-9435-4f26-b87e-40ea31ae20da",
+          "text": "<p>It is a single app, but every person sees a different interface.</p>"
+        },
+        {
+          "id": "11",
+          "guid": "22c25d1e-6425-4792-9263-df61497a3eaa",
+          "text": "<p>When a user logs in, the app checks who they are and shows only the tools and information made for that role.</p>"
+        },
+        {
+          "id": "12",
+          "guid": "3a854eeb-45b6-47e8-84c4-960a963fb255",
+          "heading": "Interface for Each User",
+          "children": [
+            {
+              "id": "13",
+              "guid": "5b9d60f9-0585-4524-b0f8-5d635c13726f",
+              "text": "<p>Manager and coaches see the squad, tactics board, training plans and injury list, and their main tasks are to pick the line-up, plan training and message the team.</p>"
+            },
+            {
+              "id": "14",
+              "guid": "898b3646-8138-4b17-bf4e-e69003e592f6",
+              "text": "<p>Players see their own schedule, fitness, health check and team messages, and their main tasks are to check plans, report how they feel and read notes from the coach.</p>"
+            },
+            {
+              "id": "15",
+              "guid": "b7d2af09-6a19-4348-846a-2e61bc8a9df5",
+              "text": "<p>The board of directors sees a club dashboard with results, budget, contracts and transfers, and their main tasks are to review reports and make big decisions.</p>"
+            },
+            {
+              "id": "16",
+              "guid": "75da2855-313c-4a78-941b-1149abdabc0a",
+              "text": "<p>Fans see news, fixtures, live scores and match highlights, and their main tasks are to watch highlights, follow matches and get club news.</p>"
+            },
+            {
+              "id": "17",
+              "guid": "d13e866a-a752-4c53-bf9a-52692b9e982b",
+              "text": "<p>Club staff, such as medical staff, analysts and admin, see tools for their own job, and their main tasks are to update injuries, add stats and manage schedules.</p>"
+            }
+          ]
+        },
+        {
+          "id": "18",
+          "guid": "3b838163-1bc2-4a69-b56b-86170bfbbd28",
+          "heading": "Purpose",
+          "children": [
+            {
+              "id": "19",
+              "guid": "5c41aece-5649-4e18-bfa8-7be3cf6d8d2d",
+              "text": "<p>Football clubs use many separate tools and chat apps.</p>"
+            },
+            {
+              "id": "20",
+              "guid": "2c58e154-c700-4f8b-b029-4adf9e26a586",
+              "text": "<p>Information gets lost, and private data can leak.</p>"
+            },
+            {
+              "id": "21",
+              "guid": "7634a160-6b7d-4e23-956c-643045844927",
+              "text": "<p>ClubHub puts everything in one place and keeps each person’s view private.</p>"
+            }
+          ]
+        },
+        {
+          "id": "22",
+          "guid": "53a105bd-42f1-4bf6-af47-654d67c1aefb",
+          "heading": "Main Functions",
+          "children": [
+            {
+              "id": "23",
+              "guid": "24716b14-d829-4ae4-8bbe-7bd1a48aac9f",
+              "text": "<p>The app helps the manager plan matches, line-ups and training.</p>"
+            },
+            {
+              "id": "24",
+              "guid": "e9ef2699-487a-4511-a9f9-ff0f352542a3",
+              "text": "<p>It tracks player fitness and injuries.</p>"
+            },
+            {
+              "id": "25",
+              "guid": "d4dc0ce6-9ef9-4c73-a322-49630c135b7a",
+              "text": "<p>It lets the manager and coaches send team messages and reminders.</p>"
+            },
+            {
+              "id": "26",
+              "guid": "e953f601-99fb-4bba-9369-45d6c49a4f36",
+              "text": "<p>It shows the board the main club numbers.</p>"
+            },
+            {
+              "id": "27",
+              "guid": "06e87d5b-085b-4ba8-a332-cf3a2734cd66",
+              "text": "<p>It gives fans news, live scores and highlights.</p>"
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "guid": "b77a980d-688d-4513-936d-475c286e237c",
+          "heading": "Goals",
+          "children": [
+            {
+              "id": "29",
+              "guid": "b586e8bc-05b0-4743-b861-12b25213ee87",
+              "text": "<p>The first goal is to save time for the club.</p>"
+            },
+            {
+              "id": "30",
+              "guid": "ab1494af-4df6-4140-aa44-6f76f74e5aba",
+              "text": "<p>The second goal is to help the team stay organised.</p>"
+            },
+            {
+              "id": "31",
+              "guid": "0132db42-d306-46a2-acee-aa8e9ca49c3a",
+              "text": "<p>The third goal is to bring fans closer to the club.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "guid": "174cafa0-9256-4b1d-a928-6109b41a7896",
+      "heading": "Project Scope",
+      "children": [
+        {
+          "id": "33",
+          "guid": "451ef765-8054-4d0f-a17e-71d8d6f9c2ac",
+          "heading": "What Is Included",
+          "children": [
+            {
+              "id": "34",
+              "guid": "5e764484-4353-4535-9ed4-abf88bc2787d",
+              "text": "<p>The app has separate interfaces for the manager and coaches, players, the board, fans and club staff.</p>"
+            },
+            {
+              "id": "35",
+              "guid": "3ee49964-5e7e-4318-8302-530d54356e66",
+              "text": "<p>It includes squad profiles, line-ups, a training calendar and fitness tracking.</p>"
+            },
+            {
+              "id": "36",
+              "guid": "7828a01d-dd82-4941-aba3-4131f2a9b0f5",
+              "text": "<p>It lets staff send team messages and announcements.</p>"
+            },
+            {
+              "id": "37",
+              "guid": "84c72d99-1bea-4cb9-bc81-9fe520cb425c",
+              "text": "<p>It has a board dashboard with the main club numbers.</p>"
+            },
+            {
+              "id": "38",
+              "guid": "83f3d2bb-fdcd-4260-9cf2-59f42bd7592d",
+              "text": "<p>It gives fans news, live scores and match highlights.</p>"
+            }
+          ]
+        },
+        {
+          "id": "39",
+          "guid": "81cd2d8e-0112-4574-9bf9-dd58bc572f87",
+          "heading": "What Is Not Included",
+          "children": [
+            {
+              "id": "40",
+              "guid": "b3f855c8-895b-448c-93d1-914142b2db8f",
+              "text": "<p>The app will not live stream full matches, because those rights belong to broadcasters.</p>"
+            },
+            {
+              "id": "41",
+              "guid": "6e56fb16-d302-462f-bdee-2b7be5192259",
+              "text": "<p>It will not have betting or gambling.</p>"
+            },
+            {
+              "id": "42",
+              "guid": "45094d7f-5cf9-4b78-ad6d-1d1000379435",
+              "text": "<p>It will not handle payroll or player salary payments.</p>"
+            },
+            {
+              "id": "43",
+              "guid": "e557682a-581a-4788-a147-ef8e5f6b3cb6",
+              "text": "<p>It will not have advanced scouting with AI.</p>"
+            },
+            {
+              "id": "44",
+              "guid": "9a9e9755-c361-4479-8c19-3078061280f2",
+              "text": "<p>Youth academy tools can come in a later version.</p>"
+            }
+          ]
+        },
+        {
+          "id": "45",
+          "guid": "e18cb606-d783-4ef8-8b99-72fbea69b1f8",
+          "heading": "First Version",
+          "children": [
+            {
+              "id": "46",
+              "guid": "a7243ea9-962d-4f6d-9457-f9f5d4a8aa29",
+              "text": "<p>The first version is made for one club at a time.</p>"
+            },
+            {
+              "id": "47",
+              "guid": "adb916fd-9042-4e8a-958c-ce9083beeb43",
+              "text": "<p>Each club gets its own private space.</p>"
+            },
+            {
+              "id": "48",
+              "guid": "019f7a32-ad7e-4941-8d62-5114b1f7c5a9",
+              "text": "<p>The app is in English only.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "guid": "74e259a8-7ca2-4540-90be-1b2fe8bb04dc",
+      "heading": "Uniqueness",
+      "children": [
+        {
+          "id": "50",
+          "guid": "a1d8181c-66ac-4f0c-827e-1ab1be0ac301",
+          "heading": "Existing Tools",
+          "children": [
+            {
+              "id": "51",
+              "guid": "19bfc0ca-8a19-4f8d-acc1-09c4306e9017",
+              "text": "<p>Hudl [2] is used for video analysis.</p>"
+            },
+            {
+              "id": "52",
+              "guid": "8edb3e1c-4a63-41aa-bdf8-96ed1090a2d9",
+              "text": "<p>Catapult [3] and STATSports [4] are used for fitness and GPS tracking data.</p>"
+            },
+            {
+              "id": "53",
+              "guid": "7af494a9-e924-4ff5-96d7-e1cf9a4fe68c",
+              "text": "<p>Kitman Labs [5] is used for injury and athlete data.</p>"
+            },
+            {
+              "id": "54",
+              "guid": "8b8a977e-05b1-4475-af01-a45818d279d8",
+              "text": "<p>TeamSnap [6] is used to manage smaller teams.</p>"
+            },
+            {
+              "id": "55",
+              "guid": "06890bec-a021-4063-ad87-b9e1fc59217d",
+              "text": "<p>Fans use the club’s official app [1] or apps like OneFootball [7] and FotMob [8] for news, scores and highlights.</p>"
+            }
+          ]
+        },
+        {
+          "id": "56",
+          "guid": "a90cb44e-f597-4cbc-b193-d2e6c6b2aa0c",
+          "heading": "Gap Analysis",
+          "children": [
+            {
+              "id": "57",
+              "guid": "6f36cbdd-ff58-4050-b13b-5e4b80c68b39",
+              "text": "<p>Staff tools and fan apps are separate, so no single app serves everyone at the club.</p>"
+            },
+            {
+              "id": "58",
+              "guid": "731314a0-7a2f-4429-a665-b863e61a0fc0",
+              "text": "<p>Fitness, injury and tactics data sit in different tools, so a manager has to open many apps.</p>"
+            },
+            {
+              "id": "59",
+              "guid": "bd9e7d7d-9726-4879-9288-6ba5132d9aa5",
+              "text": "<p>Boards often get reports late, as emails or slides made by hand.</p>"
+            },
+            {
+              "id": "60",
+              "guid": "b594a4ee-7273-4d03-86da-06fab6f5b632",
+              "text": "<p>Tools for small teams, like TeamSnap, are too basic for a professional club.</p>"
+            }
+          ]
+        },
+        {
+          "id": "61",
+          "guid": "32da48c2-c612-4d31-8435-115293d6e659",
+          "heading": "What Makes ClubHub Different",
+          "children": [
+            {
+              "id": "62",
+              "guid": "92be2852-2d6a-4f41-8576-f9e9f9b5c9a7",
+              "text": "<p>ClubHub is one app with one source of truth for the whole club.</p>"
+            },
+            {
+              "id": "63",
+              "guid": "fb926e3f-4651-48f4-871f-24e87c6c52b5",
+              "text": "<p>Each role gets its own separate interface.</p>"
+            },
+            {
+              "id": "64",
+              "guid": "939052f7-8586-4ffd-a6b9-7b719c02e540",
+              "text": "<p>When the medical staff mark a player as injured, the manager sees it at once.</p>"
+            },
+            {
+              "id": "65",
+              "guid": "e5dc6862-ff0a-41a1-86c6-bc1a80dfc5ba",
+              "text": "<p>The board dashboard updates at the same time.</p>"
+            },
+            {
+              "id": "66",
+              "guid": "0ef16588-046f-454a-8471-f36650ca24de",
+              "text": "<p>The fan app can show the news after the club approves it.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67",
+      "guid": "8b4677ed-e571-4819-ba15-f24dafb2ccff",
+      "heading": "Rationale",
+      "children": [
+        {
+          "id": "68",
+          "guid": "aad58ddb-59d4-4d06-8d5f-b65584990411",
+          "heading": "The Problem",
+          "children": [
+            {
+              "id": "69",
+              "guid": "6fa18203-6609-4d36-a42e-80af07515a55",
+              "text": "<p>A big football club has a squad of 25 or more players, hundreds of staff, a board and millions of fans.</p>"
+            },
+            {
+              "id": "70",
+              "guid": "4c9c72da-c941-4d6a-b371-e645a4be0f16",
+              "text": "<p>Each group needs different information.</p>"
+            },
+            {
+              "id": "71",
+              "guid": "f0dda9d3-bd22-471c-8c35-7c2bc8194df4",
+              "text": "<p>Today they depend on many tools that do not talk to each other.</p>"
+            },
+            {
+              "id": "72",
+              "guid": "dd994cba-2722-47e2-8604-29e4a784f865",
+              "text": "<p>This wastes time, causes mistakes and puts private information at risk.</p>"
+            }
+          ]
+        },
+        {
+          "id": "73",
+          "guid": "806b4fc5-ebcc-46f6-bb7f-c0cfa1db49aa",
+          "heading": "Why This Project Is Worth the Resources",
+          "children": [
+            {
+              "id": "74",
+              "guid": "77878996-5d8c-483b-aa1d-f717b35a6f72",
+              "text": "<p>Clubs already spend a lot on technology and will pay for tools that help them win.</p>"
+            },
+            {
+              "id": "75",
+              "guid": "ab0a1d3f-917d-4a82-9428-3fcfb32b0072",
+              "text": "<p>One app can replace several tools, so the club saves money and time.</p>"
+            },
+            {
+              "id": "76",
+              "guid": "a596c2eb-e205-4269-aabf-5a2243da147b",
+              "text": "<p>The fan side can bring new income to the club.</p>"
+            },
+            {
+              "id": "77",
+              "guid": "35b2a933-2546-45ad-8f06-5fa55c92c305",
+              "text": "<p>It can start with one club and then grow to other clubs, leagues and sports.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78",
+      "guid": "97f37ba4-cebd-4b86-8320-b1cb60586196",
+      "heading": "Objectives",
+      "children": [
+        {
+          "id": "79",
+          "guid": "1319bb1c-7a65-444c-9a09-5b7abda611cb",
+          "text": "<p>Give each person at the club the right interface in one app.</p>"
+        },
+        {
+          "id": "80",
+          "guid": "42ae7037-9098-42b0-b61f-e23dbc25473a",
+          "text": "<p>Cut the time the manager and coaches spend on planning and reports by 30%.</p>"
+        },
+        {
+          "id": "81",
+          "guid": "368ca2cf-79c6-4158-a908-f7e128307974",
+          "text": "<p>Keep training, fitness and injury information for every player in one place.</p>"
+        },
+        {
+          "id": "82",
+          "guid": "66a70006-b63e-4a4a-89d5-3d1f6dabe91f",
+          "text": "<p>Give the board a clear, up-to-date club report without waiting for staff.</p>"
+        },
+        {
+          "id": "83",
+          "guid": "4f60fa18-64f3-45a4-8712-b8714c60fbea",
+          "text": "<p>Grow fan engagement with news, live scores and highlights.</p>"
+        },
+        {
+          "id": "84",
+          "guid": "c12940da-e686-4d67-9c61-086082ecea36",
+          "text": "<p>Keep private data safe, so every user sees only what they should.</p>"
+        }
+      ]
+    },
+    {
+      "id": "85",
+      "guid": "1c884cc4-dfb3-4bfd-8f84-31d0dc65dec0",
+      "heading": "Success Criteria",
+      "children": [
+        {
+          "id": "86",
+          "guid": "5e4a523f-54a6-4453-bddb-ecad160d87cd",
+          "heading": "Business",
+          "children": [
+            {
+              "id": "87",
+              "guid": "c602297b-0e69-422e-9935-eb2625f2a405",
+              "text": "<p>At least 4 clubs sign up in the first year.</p>"
+            },
+            {
+              "id": "88",
+              "guid": "6a112852-6030-483b-848e-ae0f925ffa2a",
+              "text": "<p>At least 5% of fans pay for Premium.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-83"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-83"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "89",
+          "guid": "c9486680-8d97-498e-b045-79e67536dae5",
+          "heading": "Club Users",
+          "children": [
+            {
+              "id": "90",
+              "guid": "f9e86580-c8aa-4736-aa53-31ec7b0c8af8",
+              "text": "<p>At least 90% of staff and players use the app every week after 3 months at a club.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-79"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-79"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "91",
+              "guid": "84f6abca-f5b0-4942-856b-f1fc17b2c6ad",
+              "text": "<p>Manager planning time goes down by 30%, measured with a time log.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-80"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-80"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "92",
+              "guid": "c117b28f-ac88-448b-a51f-686a55c7f687",
+              "text": "<p>A board report takes under 5 minutes to produce instead of days.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-82"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-82"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "93",
+          "guid": "39196f80-f806-467c-b93c-7598b43cba7e",
+          "heading": "Fans",
+          "children": [
+            {
+              "id": "94",
+              "guid": "20d17952-56d1-4f7f-8a6d-6f66f7a2986a",
+              "text": "<p>The app reaches 200,000 fan users in year one, and 40% of them use it every month.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-83"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-83"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "95",
+              "guid": "95157eef-e1bb-4e75-97ef-4af270c940e5",
+              "text": "<p>Goal clips are posted within 10 minutes.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-83"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-83"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "96",
+              "guid": "85d94d35-47df-45f4-8f2f-dd97f37bcfbd",
+              "text": "<p>Full highlights are posted within 1 hour after the final whistle.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-83"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-83"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "97",
+              "guid": "8038a366-8015-4069-8198-784316b70148",
+              "text": "<p>The fan app gets a store rating of 4.4 stars or higher.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-83"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-83"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "98",
+          "guid": "9e82cdd4-db3e-4add-8237-43df054c69f6",
+          "heading": "Technical",
+          "children": [
+            {
+              "id": "99",
+              "guid": "07b72b9b-6217-4cf6-abc9-cb73b1f0e0ad",
+              "text": "<p>The app is up 99.9% of the time on match days.</p>"
+            },
+            {
+              "id": "100",
+              "guid": "5391dee3-86ae-487a-8edd-5b018c6afc3c",
+              "text": "<p>There are zero serious data leaks.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-84"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-84"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "101",
+      "guid": "867ad67f-7369-4d8d-b9ca-4d8a12846a06",
+      "heading": "Operating Environment",
+      "children": [
+        {
+          "id": "102",
+          "guid": "77a356b8-305b-4689-adb3-90c71aeb06d2",
+          "text": "<p>Platform: ClubHub is one mobile app for iOS and Android, with tablet support for coaches and a web portal for the board and club admin.</p>"
+        },
+        {
+          "id": "103",
+          "guid": "c6381f63-ccfe-43ec-8fa6-bc902eb819ac",
+          "text": "<p>Mobile systems: The mobile app runs on iOS 15 or newer and Android 10 or newer.</p>"
+        },
+        {
+          "id": "104",
+          "guid": "24e8cf31-6980-4bb2-83a2-6ce2755b7573",
+          "text": "<p>Web browsers: The web portal works on the latest Chrome, Edge, Firefox and Safari.</p>"
+        },
+        {
+          "id": "105",
+          "guid": "3e534ff1-ff30-400c-a73f-c58773a41753",
+          "text": "<p>Hardware for users: Users need a smartphone, tablet or computer with internet, and coaches may use a tablet at the training ground.</p>"
+        },
+        {
+          "id": "106",
+          "guid": "3633f869-d02b-4afe-afad-caab7d93d66c",
+          "text": "<p>Other hardware: The app can use data from GPS vests and similar trackers, through file import in the first version.</p>"
+        },
+        {
+          "id": "107",
+          "guid": "09669bdf-cfd4-40cb-be75-e8a99687c6d2",
+          "text": "<p>Back end: The back end runs on cloud servers, with a video delivery network so highlights load fast for many fans.</p>"
+        },
+        {
+          "id": "108",
+          "guid": "14236977-a1ca-4554-b712-2df815b81989",
+          "text": "<p>Offline use: Staff and players can view the schedule and squad without internet, and changes sync later.</p>"
+        }
+      ]
+    },
+    {
+      "id": "109",
+      "guid": "3d585b30-3392-490d-996f-d9098f53af44",
+      "heading": "User Analysis",
+      "children": [
+        {
+          "id": "110",
+          "guid": "f394d4d8-29b2-4561-a52e-0a77c7a0e5c1",
+          "heading": "Favorite (Main) User Classes",
+          "children": [
+            {
+              "id": "111",
+              "guid": "f98e07ca-70de-433f-a613-be8119ca0f31",
+              "text": "<p>Manager and coaching staff: They use the app every day, and the most powerful tools are made for them.</p>"
+            },
+            {
+              "id": "112",
+              "guid": "71205254-bf85-4303-a445-b7fdffa68c7a",
+              "text": "<p>Players: They use the app daily for their schedule, health check and messages.</p>"
+            }
+          ]
+        },
+        {
+          "id": "113",
+          "guid": "28754011-a6ec-4565-bb9b-ae2e66fa30f6",
+          "heading": "Other (Secondary) User Classes",
+          "children": [
+            {
+              "id": "114",
+              "guid": "87a3c283-1e8f-4b16-87b7-804e3b73d659",
+              "text": "<p>Board of directors: They need a simple view of club numbers and decisions.</p>"
+            },
+            {
+              "id": "115",
+              "guid": "594e6a9e-8f84-496c-8b04-9be86362dbc8",
+              "text": "<p>Fans: They are the biggest group and mostly use the app for news, scores and highlights.</p>"
+            },
+            {
+              "id": "116",
+              "guid": "f03968f7-7843-4272-90f6-0133e18add31",
+              "text": "<p>Club staff: This group includes the medical team, analysts, media team and admin, who keep the data up to date.</p>"
+            }
+          ]
+        },
+        {
+          "id": "117",
+          "guid": "18cf7993-6313-42d3-9729-11fc506ff090",
+          "heading": "Indirect User Classes",
+          "children": [
+            {
+              "id": "118",
+              "guid": "9180004c-f2ed-4aa1-a8e1-8f4999e30ef7",
+              "text": "<p>Sponsors are indirect users because they reach fans through the app.</p>"
+            },
+            {
+              "id": "119",
+              "guid": "0deb5bf4-0817-4151-b0e7-fd64bf6a4f73",
+              "text": "<p>Broadcasters and the league are indirect users because they set the rules for video and data.</p>"
+            },
+            {
+              "id": "120",
+              "guid": "a74113e3-eb1e-4e05-87fc-8ec6ad2a0bfa",
+              "text": "<p>Parents of young academy players become indirect users once academy tools are added later.</p>"
+            },
+            {
+              "id": "121",
+              "guid": "8a6df671-5d1e-492c-8b3d-dca097e308a8",
+              "text": "<p>Media and journalists are indirect users because they receive news that the club approves.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "122",
+      "guid": "cb191071-c723-43a4-99c8-9d1f93272cf1",
+      "heading": "Value Proposition",
+      "children": [
+        {
+          "id": "123",
+          "guid": "67d813fd-eb30-4aa0-9d6d-405a0a9e8884",
+          "text": "<p>For the club: The club gets one app instead of many tools, and private data stays safe.</p>"
+        },
+        {
+          "id": "124",
+          "guid": "7805ab66-859c-4dae-9944-f8b653883d2a",
+          "text": "<p>For the manager: The manager plans faster because fitness, injuries and squad info are on one screen.</p>"
+        },
+        {
+          "id": "125",
+          "guid": "683064a6-e2cd-4d6d-9f85-84f714737303",
+          "text": "<p>For players: Players have their schedule, messages and health check in their pocket.</p>"
+        },
+        {
+          "id": "126",
+          "guid": "92196a45-036f-45c7-af80-7d5af883158f",
+          "text": "<p>For the board: The board sees live club numbers and reports without waiting.</p>"
+        },
+        {
+          "id": "127",
+          "guid": "8f61d3eb-0b83-45de-91ce-f44b5cc0c3bd",
+          "text": "<p>For fans: Fans get one official place for news, live scores and highlights.</p>"
+        },
+        {
+          "id": "128",
+          "guid": "24e05787-b8de-4076-b30e-e67bb8573ee9",
+          "text": "<p>For everyone: Everyone gets simple screens made for their role, with nothing extra.</p>"
+        }
+      ]
+    },
+    {
+      "id": "129",
+      "guid": "a1adaa6a-6f96-4459-9c95-245692b44e47",
+      "heading": "Monetization Strategy",
+      "children": [
+        {
+          "id": "130",
+          "guid": "ccb16917-295a-4ee5-a071-c77e8aaf19d7",
+          "text": "<p>Club licence (main income): Each club pays a yearly fee based on its size: about $10,000 for small clubs, $40,000 for mid-size clubs and $120,000 for top clubs.</p>"
+        },
+        {
+          "id": "131",
+          "guid": "dd2a8ae9-f21f-4715-86c1-0ce0c228f9a6",
+          "text": "<p>Fan Premium: Fans can pay $4.99 per month or $39.99 per year for the full highlights library, behind-the-scenes content and early ticket access.</p>"
+        },
+        {
+          "id": "132",
+          "guid": "684916fc-b06b-4a74-ba7f-a5ba4508021f",
+          "text": "<p>Club share: A share of the Premium income goes back to the club.</p>"
+        },
+        {
+          "id": "133",
+          "guid": "768cb568-acfc-4020-83aa-a1151d031d44",
+          "text": "<p>Sponsors and ads: The free fan side can show club-approved sponsor spots.</p>"
+        },
+        {
+          "id": "134",
+          "guid": "b7af7b5a-94f8-4c5e-add6-218db8df964b",
+          "text": "<p>Tickets and shop: ClubHub takes a small commission, about 5%, on tickets and club shop sales.</p>"
+        },
+        {
+          "id": "135",
+          "guid": "2b2a06c5-a07e-4eca-964b-bb306f89218e",
+          "text": "<p>Free fan plan: The free plan gives fans news, scores and short highlights.</p>"
+        },
+        {
+          "id": "136",
+          "guid": "765143c9-1094-4c3f-bd49-e637a2ab6ec6",
+          "text": "<p>Note: All prices are estimates.</p>"
+        }
+      ]
+    },
+    {
+      "id": "137",
+      "guid": "82ff324f-1416-49dd-a1d8-ed20d120f6d7",
+      "heading": "User Acquisition Projection",
+      "children": [
+        {
+          "id": "138",
+          "guid": "10039e7e-3eca-4489-8791-b3ee0c10985a",
+          "heading": "Year-One Goal",
+          "children": [
+            {
+              "id": "139",
+              "guid": "f2df80c4-baec-4c97-bb0c-c85074c444fe",
+              "text": "<p>The goal is to sign 4 clubs in the first year.</p>"
+            },
+            {
+              "id": "140",
+              "guid": "faee2534-5fde-4765-a114-e9c4e92626e8",
+              "text": "<p>These clubs would bring about 1,000 staff, players and board members.</p>"
+            },
+            {
+              "id": "141",
+              "guid": "40e6bb42-67fe-48ae-b216-5ff174937383",
+              "text": "<p>The app should reach 200,000 fans.</p>"
+            },
+            {
+              "id": "142",
+              "guid": "a7cc0b46-cdcf-486b-9d3f-90949897a305",
+              "text": "<p>About 5% of fans, or 10,000 people, should pay for Premium.</p>"
+            },
+            {
+              "id": "143",
+              "guid": "81440632-6908-45db-a5bf-fda361ff3918",
+              "text": "<p>That would bring in about $200,000 from club licences and $400,000 from Premium, which is about $600,000 before the club share.</p>"
+            },
+            {
+              "id": "144",
+              "guid": "466dbbd7-d982-4d72-a3af-1da4354508cf",
+              "text": "<p>These numbers are estimates.</p>"
+            }
+          ]
+        },
+        {
+          "id": "145",
+          "guid": "3d3b9ac9-fcd6-4e78-8bdc-8f848a2ae1d1",
+          "heading": "Growth Plan",
+          "children": [
+            {
+              "id": "146",
+              "guid": "d0b6a063-4142-40b0-b330-8dcfe089d90e",
+              "text": "<p>By month 3, there is 1 pilot club with about 250 staff and players and 10,000 fans.</p>"
+            },
+            {
+              "id": "147",
+              "guid": "3e110cdf-3165-4871-8372-197ea6b56c66",
+              "text": "<p>By month 6, there are 2 clubs and 80,000 fans.</p>"
+            },
+            {
+              "id": "148",
+              "guid": "e13791e2-b968-48d9-b766-9a53192eb994",
+              "text": "<p>By month 9, there are 3 clubs and 140,000 fans.</p>"
+            },
+            {
+              "id": "149",
+              "guid": "a08c500d-5999-46ae-ab11-f08a2b539b2e",
+              "text": "<p>By month 12, there are 4 clubs and 200,000 fans.</p>"
+            }
+          ]
+        },
+        {
+          "id": "150",
+          "guid": "107db2ba-5228-4ee5-93a2-2cad71908d0f",
+          "heading": "How We Will Get Clubs",
+          "children": [
+            {
+              "id": "151",
+              "guid": "df47ac91-378b-4405-8725-fc9766aa8b5e",
+              "text": "<p>We will meet club technology and commercial directors.</p>"
+            },
+            {
+              "id": "152",
+              "guid": "835db384-2e53-437d-9b5b-dd66fafa4c67",
+              "text": "<p>We will offer each club a free pilot season.</p>"
+            },
+            {
+              "id": "153",
+              "guid": "bcb4305f-2d37-469e-9f8b-d3efbae35e34",
+              "text": "<p>We will use a case study from the first club to win more clubs.</p>"
+            }
+          ]
+        },
+        {
+          "id": "154",
+          "guid": "6738b468-180d-46c7-8b9d-ff4898e488ce",
+          "heading": "How We Will Get Fans",
+          "children": [
+            {
+              "id": "155",
+              "guid": "facbc887-c005-40d7-86d6-8c9b88844288",
+              "text": "<p>Each club will promote the app on its website and social media.</p>"
+            },
+            {
+              "id": "156",
+              "guid": "13879a72-6eab-4222-9ad7-1bbe50e33e6f",
+              "text": "<p>We will put QR codes at the stadium and send match-day notifications.</p>"
+            },
+            {
+              "id": "157",
+              "guid": "673f795d-1996-46eb-bca8-430b48506744",
+              "text": "<p>New fans will get a free month of Premium.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "158",
+      "guid": "bd9a0ea0-b944-44be-a4e8-a18fb53ff3f6",
+      "heading": "Constraints and Limitations",
+      "children": [
+        {
+          "id": "159",
+          "guid": "acffc0a4-52b6-4dc6-868f-2ba5484d3302",
+          "text": "<p>Data protection laws: Player health data is very sensitive, so the app must follow laws like the GDPR [9].</p>"
+        },
+        {
+          "id": "160",
+          "guid": "19d7adda-f9cd-47f2-8176-30d6791dbfa8",
+          "text": "<p>Video rights: Leagues and broadcasters own most match footage, so the app can only show clips the club is allowed to use.</p>"
+        },
+        {
+          "id": "161",
+          "guid": "b108b747-2fa9-4896-85f5-2cbed39f1e0e",
+          "text": "<p>Match-day traffic: Many fans open the app at the same time, which needs strong servers and costs money.</p>"
+        },
+        {
+          "id": "162",
+          "guid": "cd5d1f75-9312-4f41-91de-87c50dd2836b",
+          "text": "<p>Secrets: Line-ups and transfer plans are valuable, so the app is a target for hackers.</p>"
+        },
+        {
+          "id": "163",
+          "guid": "128d9e33-5d55-4297-bfe1-2f4f96a5398f",
+          "text": "<p>Other systems: Clubs already use GPS, video and finance tools, so connecting with them takes time.</p>"
+        },
+        {
+          "id": "164",
+          "guid": "417a791d-198d-413b-8241-d9728d51c47e",
+          "text": "<p>Slow adoption: Coaches and players may not want to change the tools they know.</p>"
+        },
+        {
+          "id": "165",
+          "guid": "aa270335-679a-4e62-a6fb-26e13a6a5aa1",
+          "text": "<p>App store fees: Apple [10] and Google [11] take a share of in-app payments.</p>"
+        },
+        {
+          "id": "166",
+          "guid": "059e6abc-7287-4ce9-9680-665063288c54",
+          "text": "<p>Small team: Fewer developers means a smaller first version.</p>"
+        }
+      ]
+    },
+    {
+      "id": "167",
+      "guid": "11e03f11-8dcc-4b95-bdb5-a4a514169c0d",
+      "heading": "Use Case Scenarios",
+      "children": [
+        {
+          "id": "168",
+          "guid": "ba50a0c5-4615-4417-9258-40fcf1be716b",
+          "text": "<p>Picking the match squad: The manager chooses the formation and line-up, then sends it to the players.</p>"
+        },
+        {
+          "id": "169",
+          "guid": "2512a754-c1de-4d4d-9c9f-aae696a993df",
+          "text": "<p>Daily check-in: A player opens the app to see today’s training, fills in a short health check and reads a message from the coach.</p>"
+        },
+        {
+          "id": "170",
+          "guid": "59eed70b-a6c9-423f-9a93-3245ce335e9d",
+          "text": "<p>Monthly board review: A board member opens the dashboard to see results, budget and contracts ending soon.</p>"
+        },
+        {
+          "id": "171",
+          "guid": "cd274941-7b11-4665-8192-198adc54c7b5",
+          "text": "<p>Watching highlights: A fan gets a goal alert, then watches the highlights and checks the next fixture.</p>"
+        }
+      ]
+    },
+    {
+      "id": "172",
+      "guid": "daee6b99-c9c6-434e-a94f-2d0279459ef0",
+      "heading": "Detailed Use Case",
+      "children": [
+        {
+          "id": "173",
+          "guid": "d83b52df-08ad-416b-b25b-53242946a2ab",
+          "heading": "Use Case: Manager Picks the Match Squad and Sends the Line-up",
+          "children": [
+            {
+              "id": "174",
+              "guid": "1ea546f7-83ee-4009-ad21-444751e9e0e2",
+              "text": "<p>Main actor: The manager starts and completes the process.</p>"
+            },
+            {
+              "id": "175",
+              "guid": "70dc31a0-c134-489e-8093-509bce99e753",
+              "text": "<p>Other actors: The players and assistant coaches also take part.</p>"
+            },
+            {
+              "id": "176",
+              "guid": "888490fb-ab68-4749-8527-798188efe1fa",
+              "text": "<p>Description: The manager picks the starting players, substitutes and formation for the next match, and sends the line-up to the squad.</p>"
+            },
+            {
+              "id": "177",
+              "guid": "b6faf31f-2325-4c92-ae64-809b749bee43",
+              "text": "<p>Preconditions: The manager is logged in, the match is in the fixture list, and player status is up to date.</p>"
+            },
+            {
+              "id": "178",
+              "guid": "f4e88c32-f561-4afb-b9b2-2924bfcc7488",
+              "text": "<p>Trigger: The manager opens the Match Centre and taps the next match.</p>"
+            }
+          ]
+        },
+        {
+          "id": "179",
+          "guid": "15e93efb-5322-4044-b142-6700205a20af",
+          "heading": "Main Steps",
+          "children": [
+            {
+              "id": "180",
+              "guid": "fc5d24b2-5f82-4032-b772-e9a4bc4b93d5",
+              "text": "<p>The app shows the full squad with a colour for each player: green (fit), yellow (tired or doubtful) and red (injured or suspended).</p>"
+            },
+            {
+              "id": "181",
+              "guid": "6aa99dfa-caf4-458c-874c-ccd642926fec",
+              "text": "<p>The manager picks a formation, for example 4-3-3.</p>"
+            },
+            {
+              "id": "182",
+              "guid": "93efb7db-4808-4e93-ad12-5f01eaab9d76",
+              "text": "<p>The manager drags players into positions on the pitch board and picks the substitutes.</p>"
+            },
+            {
+              "id": "183",
+              "guid": "3816dc59-e773-45d7-b585-9c60ec32c80f",
+              "text": "<p>The app checks the line-up: 11 starters and the right number of substitutes.</p>"
+            },
+            {
+              "id": "184",
+              "guid": "7fd9bcee-5d6e-4f0e-8ca9-a1780b44d673",
+              "text": "<p>The manager adds notes for players or for groups, such as the defenders.</p>"
+            },
+            {
+              "id": "185",
+              "guid": "b90d4c16-e0b3-4093-a9c9-0350b0fc3524",
+              "text": "<p>The manager saves a draft. Assistant coaches can view it and leave comments.</p>"
+            },
+            {
+              "id": "186",
+              "guid": "0f5e43cc-3f2b-4a08-9ed5-0d8c408ad662",
+              "text": "<p>The manager taps Confirm and chooses when the line-up should be sent.</p>"
+            },
+            {
+              "id": "187",
+              "guid": "5eeb4c87-f94a-47a5-a315-bbfff21b9360",
+              "text": "<p>At that time, the app locks the line-up and sends a notification to all players and staff.</p>"
+            },
+            {
+              "id": "188",
+              "guid": "adc7c949-5fa7-4db9-9415-2f67555771fa",
+              "text": "<p>Each player opens it and taps Seen. The manager can see who has read it.</p>"
+            }
+          ]
+        },
+        {
+          "id": "189",
+          "guid": "c0d4fa35-dba2-4f49-934c-92fd1639d520",
+          "heading": "Other Paths",
+          "children": [
+            {
+              "id": "190",
+              "guid": "bada9584-dd84-4cf4-8507-3ed59467fdab",
+              "text": "<p>Injured or suspended player picked: The app shows a warning, and the manager can continue only by giving a reason.</p>"
+            },
+            {
+              "id": "191",
+              "guid": "482b530a-1f8e-446e-aeab-c3e9532e5124",
+              "text": "<p>No internet: The line-up is saved on the device and sent when the connection comes back.</p>"
+            },
+            {
+              "id": "192",
+              "guid": "de7a8094-abed-4442-acc9-a9b6a9aecfc9",
+              "text": "<p>Change after sending: The manager edits the line-up, and players get a new notification that shows what changed.</p>"
+            }
+          ]
+        },
+        {
+          "id": "193",
+          "guid": "d950dfc1-4b1b-4add-a9d2-cd8607549ca4",
+          "heading": "Result",
+          "children": [
+            {
+              "id": "194",
+              "guid": "dac1ddeb-582f-4db2-a7a8-a1fa261a8e2d",
+              "text": "<p>The final line-up is saved in the match history.</p>"
+            },
+            {
+              "id": "195",
+              "guid": "0ac8f823-f662-4973-b3b3-dc8469480f5c",
+              "text": "<p>Players and staff have been told.</p>"
+            },
+            {
+              "id": "196",
+              "guid": "56b88fa3-7f91-4707-8a83-8d8dd7e7ebb1",
+              "text": "<p>The board can see the line-up after the match.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "197",
+      "guid": "737df4cd-2299-43ae-ab83-78c524e11c09",
+      "heading": "Product Features",
+      "children": [
+        {
+          "id": "198",
+          "guid": "1b3916ca-b9a6-4cf3-ab6e-01e46eb80609",
+          "text": "<p>Secure login and role-based interfaces: Each user logs in securely and sees only the screens made for their role.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-79",
+              "CHB-84",
+              "CHB-168"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-79",
+                  "CHB-84",
+                  "CHB-168"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "199",
+          "guid": "7f58c1e4-8236-499d-9fc8-75e83d9318ac",
+          "text": "<p>Squad profiles: The app stores each player’s details, position, contract end date and status.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-81",
+              "CHB-168"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-81",
+                  "CHB-168"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "200",
+          "guid": "96a0ce00-1232-444b-ae1c-c8c272376b42",
+          "text": "<p>Line-up and tactics board: The manager can pick a formation, place players and substitutes, and add notes.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-80",
+              "CHB-168"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-80",
+                  "CHB-168"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "201",
+          "guid": "abccc2ad-d6bc-40e8-b72b-802ed1d4357d",
+          "text": "<p>Training and match calendar: Coaches can schedule sessions, matches, meetings and travel in one calendar.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-80",
+              "CHB-81",
+              "CHB-169"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-80",
+                  "CHB-81",
+                  "CHB-169"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "202",
+          "guid": "b7d5b772-4889-4187-8798-9c20350eb33e",
+          "text": "<p>Fitness and injury tracker: The app tracks injuries, daily health checks and each player’s availability with colours.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-81",
+              "CHB-168",
+              "CHB-169"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-81",
+                  "CHB-168",
+                  "CHB-169"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "203",
+          "guid": "e0a863cd-b5a4-41ca-a368-85f1c55033ca",
+          "text": "<p>Player stats and match ratings: The app records goals, assists, minutes played and coach ratings.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-81"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-81"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "204",
+          "guid": "e694024d-ffc0-4603-b08d-d6bd2ac9d431",
+          "text": "<p>Opponent report: Coaches can add simple notes on the next team’s style and key players.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-80"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-80"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "205",
+          "guid": "023e8875-53be-421d-8704-f70c1faf233f",
+          "text": "<p>Team announcements and chat: The manager and coaches can message the whole squad, a group or one player.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-80",
+              "CHB-168",
+              "CHB-169"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-80",
+                  "CHB-168",
+                  "CHB-169"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "206",
+          "guid": "004c0932-3140-46ce-be21-b09c7f23b38e",
+          "text": "<p>Board dashboard: The board can see results, budget, contracts and squad availability in one place.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-82",
+              "CHB-170"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-82",
+                  "CHB-170"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "207",
+          "guid": "05b72177-c2f2-4b4a-889e-0540ed9153fe",
+          "text": "<p>Transfer and contract tracker: The board and manager can follow transfer targets, offers and approval steps.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-82",
+              "CHB-170"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-82",
+                  "CHB-170"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "208",
+          "guid": "72b16809-63d2-40d9-bcab-5023c2e5892c",
+          "text": "<p>Fan home: Fans can see club news, fixtures, results and live scores.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-83",
+              "CHB-171"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-83",
+                  "CHB-171"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "209",
+          "guid": "65a556ce-67ac-43e6-a3a4-da095ab4e60a",
+          "text": "<p>Match highlights and video library: Fans can watch goals and match highlights.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-83",
+              "CHB-171"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-83",
+                  "CHB-171"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "210",
+          "guid": "3fa9e960-0315-4ad5-b648-fccf48b61616",
+          "text": "<p>Tickets and shop links: Fans can buy tickets and club products through links in the app.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-83"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-83"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "211",
+          "guid": "c199e1a6-5f30-4840-8e48-152cd8c1793e",
+          "text": "<p>Fan polls and Player of the Match vote: Fans can join in with polls and vote for the Player of the Match.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-83"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-83"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "212",
+      "guid": "cc630e2d-2750-417a-9a5b-39a831c90ec5",
+      "heading": "Feature Prioritization",
+      "children": [
+        {
+          "id": "213",
+          "guid": "cb9ba3b2-fa47-4bee-b6e3-d57ea94512b9",
+          "text": "<p>Version 1 gives each main group at least one working screen, so the one-app idea can be tested properly.</p>"
+        },
+        {
+          "id": "214",
+          "guid": "f2070b33-1821-4615-ae02-27cb8d5cacdc",
+          "text": "<p>Feature 1 (Secure login and role-based interfaces) is used by everyone, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-198"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-198"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "215",
+          "guid": "4725ceb6-af5b-4c93-9fbd-490c669baccc",
+          "text": "<p>Feature 2 (Squad profiles) is used by the manager and staff, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-199"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-199"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "216",
+          "guid": "acd818f7-788c-4bee-861c-e1d1e7ca2e67",
+          "text": "<p>Feature 3 (Line-up and tactics board) is used by the manager and coaches, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-200"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-200"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "217",
+          "guid": "ff8b2197-c3b3-4a50-af30-71015638c27d",
+          "text": "<p>Feature 4 (Training and match calendar) is used by staff and players, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-201"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-201"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "218",
+          "guid": "8ca89b30-b3b9-406c-9018-9a334094a7a5",
+          "text": "<p>Feature 5 (Fitness and injury tracker) is used by medical staff, the manager and players, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-202"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-202"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "219",
+          "guid": "583c398d-57b3-4433-b9ec-4be72751b40f",
+          "text": "<p>Feature 8 (Team announcements and chat) is used by staff and players, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-205"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-205"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "220",
+          "guid": "bdaf1409-8808-499d-9eaf-2d45abb0cc78",
+          "text": "<p>Feature 9 (Board dashboard) is used by the board, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-206"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-206"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "221",
+          "guid": "7a2c36e6-4146-4990-8070-0d4a7c514978",
+          "text": "<p>Feature 11 (Fan home) is used by fans, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-208"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-208"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "222",
+          "guid": "39d80911-1a9d-452b-a87e-e1f6085c4fbf",
+          "text": "<p>Feature 12 (Match highlights and video library) is used by fans, is a must-have feature, and is planned for version 1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-209"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-209"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "223",
+          "guid": "a43c3ff5-8e70-41fd-a582-b5f01003567a",
+          "text": "<p>Feature 6 (Player stats and match ratings) is used by the manager and players, is a should-have feature, and is planned for version 1.1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-203"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-203"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "224",
+          "guid": "a7b74ead-222b-4414-8936-0e10a553c048",
+          "text": "<p>Feature 10 (Transfer and contract tracker) is used by the board and manager, is a should-have feature, and is planned for version 1.1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-207"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-207"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "225",
+          "guid": "d93e019e-754f-4ede-9853-ca0be7168eb1",
+          "text": "<p>Feature 13 (Tickets and shop links) is used by fans, is a should-have feature, and is planned for version 1.1.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-210"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-210"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "226",
+          "guid": "741efbde-f8f1-4131-a138-ea7a9d87f278",
+          "text": "<p>Feature 7 (Opponent report) is used by the manager and coaches, is a could-have feature, and is planned for version 2.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-204"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-204"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "227",
+          "guid": "84ff6b3f-ca4f-40e2-8a8e-55b73d65d9bc",
+          "text": "<p>Feature 14 (Fan polls and Player of the Match vote) is used by fans, is a could-have feature, and is planned for version 2.</p>",
+          "links": {
+            "satisfaction": [
+              "CHB-211"
+            ]
+          },
+          "history": [
+            {
+              "addedLink": {
+                "target": [
+                  "CHB-211"
+                ],
+                "type": "satisfaction"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-08T21:51:23.435Z"
+            }
+          ]
+        },
+        {
+          "id": "228",
+          "guid": "881ce44a-c97d-4eaa-92fc-84289929aaf2",
+          "text": "<p>Must-have features are needed for the first release.</p>"
+        },
+        {
+          "id": "229",
+          "guid": "3698a3e5-efba-496a-bcf6-7ed0f0c1178c",
+          "text": "<p>Should-have features come soon after launch.</p>"
+        },
+        {
+          "id": "230",
+          "guid": "1d5089cc-695b-4cb5-92a2-a7e24a727eca",
+          "text": "<p>Could-have features come in later versions.</p>"
+        }
+      ]
+    },
+    {
+      "id": "231",
+      "guid": "66dfae1a-196a-4935-b340-adf8d0a3f1cc",
+      "heading": "Functional Requirement",
+      "children": [
+        {
+          "id": "232",
+          "guid": "46eec1f8-75de-42ef-9051-11309bbcf552",
+          "text": "<p>These requirements are for the nine Version 1 features.</p>"
+        },
+        {
+          "id": "233",
+          "guid": "ae7af109-4ade-4195-8443-290e9949cac3",
+          "heading": "FR-1: Secure Login and Role-Based Interfaces",
+          "children": [
+            {
+              "id": "234",
+              "guid": "2a7010c9-da75-4531-8723-bf8c9f3514ab",
+              "text": "<p>The app shall let staff, players and board members log in with an email, a password and a two-step code.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-198",
+                  "CHB-284"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-198",
+                      "CHB-284"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "235",
+              "guid": "d6eab380-470f-4f31-90f4-06dc195bb515",
+              "text": "<p>The app shall let fans sign up with an email or with a Google or Apple account.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-198"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-198"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "236",
+              "guid": "a92175ec-875e-488a-a8b7-c961296ddb29",
+              "text": "<p>The app shall let the club admin give every user one role: manager, coach, player, medical staff, board member, admin or fan.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-198"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-198"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "237",
+              "guid": "4980aa1b-8112-41ae-b067-90f858c0ff75",
+              "text": "<p>The app shall show only the screens and data that the user’s role allows. Fans can never see staff, player or board data.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-198",
+                  "CHB-284",
+                  "CHB-285"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-198",
+                      "CHB-284",
+                      "CHB-285"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "238",
+              "guid": "381b0421-b543-460d-be88-cccc7252dcf8",
+              "text": "<p>The app shall log out staff, players and board members after 15 minutes of no activity.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-198",
+                  "CHB-284"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-198",
+                      "CHB-284"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "239",
+          "guid": "b9a0acd0-2e33-499f-a0ad-e7bd12c81895",
+          "heading": "FR-2: Squad Profiles",
+          "children": [
+            {
+              "id": "240",
+              "guid": "d7b954bb-467e-4909-bb81-11ec4e36b18b",
+              "text": "<p>The app shall store each player’s name, photo, age, position, shirt number, contract end date and status (fit, injured or suspended).</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-199"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-199"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "241",
+              "guid": "dc9bc48d-7260-4bbb-a09a-dfbe57ed15e1",
+              "text": "<p>The app shall let the manager, coaches and admin add and edit player profiles.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-199"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-199"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "242",
+              "guid": "ee6cd7a9-69e1-4eff-9f66-bf25352953bf",
+              "text": "<p>The app shall let a player view their own profile but not change it.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-199"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-199"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "243",
+              "guid": "6e801fe4-e8ed-4f29-a77e-f25488f41a14",
+              "text": "<p>The app shall show contract details only to the manager, admin and board.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-199",
+                  "CHB-285"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-199",
+                      "CHB-285"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "244",
+          "guid": "0f610857-7d2e-4e81-9fbe-c5ba3de74d93",
+          "heading": "FR-3: Line-up and Tactics Board",
+          "children": [
+            {
+              "id": "245",
+              "guid": "c2ad66b6-f69a-4096-88ee-6f9d60b082d7",
+              "text": "<p>The app shall show a pitch where the manager can pick a formation and drag players into positions.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-200"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-200"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "246",
+              "guid": "2983580e-28b1-499b-9aec-c41ae45a2511",
+              "text": "<p>The app shall allow 11 starters and substitutes up to the number the league allows.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-200"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-200"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "247",
+              "guid": "8e03a70d-7c97-4c3a-923f-e0fa0090c7c4",
+              "text": "<p>The app shall warn the manager if an injured or suspended player is picked, and ask for a reason to continue.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-200"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-200"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "248",
+              "guid": "5af36017-cc71-4b3b-8060-b062e11a8074",
+              "text": "<p>The app shall let the manager save drafts and send the final line-up at a time the manager chooses.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-200"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-200"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "249",
+              "guid": "2538d11c-a394-44d2-9315-7bff5e4669fc",
+              "text": "<p>The app shall keep a history of all past line-ups.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-200"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-200"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "250",
+          "guid": "cc5a9c5f-8964-4ae0-8ecb-2859892000b6",
+          "heading": "FR-4: Training and Match Calendar",
+          "children": [
+            {
+              "id": "251",
+              "guid": "8584a1a1-2bd9-4895-86f4-1d6bc2b23d37",
+              "text": "<p>The app shall let coaches add training sessions, matches, meetings and travel, with time, place and notes.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-201"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-201"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "252",
+              "guid": "7b27fb89-6130-4b26-9bc5-1dea9202480b",
+              "text": "<p>The app shall show each player only the events that are for them.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-201"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-201"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "253",
+              "guid": "b007d86a-8f46-4d17-82cc-f1e67bd9c00d",
+              "text": "<p>The app shall send a reminder before each event and tell users within 30 seconds if an event changes.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-201",
+                  "CHB-286"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-201",
+                      "CHB-286"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "254",
+              "guid": "a89196f2-0640-4ee4-9749-e28de9943022",
+              "text": "<p>The app shall show the last saved calendar when there is no internet.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-201",
+                  "CHB-289"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-201",
+                      "CHB-289"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "255",
+          "guid": "5c881266-3296-485e-9ba1-3ea6bfd82329",
+          "heading": "FR-5: Fitness and Injury Tracker",
+          "children": [
+            {
+              "id": "256",
+              "guid": "b19aa737-3ffb-4ced-9a0d-9fe3f5f03d72",
+              "text": "<p>The app shall let medical staff add and update an injury with its type, date and expected return.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-202"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-202"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "257",
+              "guid": "1606067e-0554-40fc-bc88-411fdf8bdef2",
+              "text": "<p>The app shall let players fill in a daily health check (sleep, tiredness and muscle soreness) in under 1 minute.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-202",
+                  "CHB-290"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-202",
+                      "CHB-290"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "258",
+              "guid": "9288ce88-4287-4537-9ac9-023f8a725a40",
+              "text": "<p>The app shall show the manager and coaches each player’s availability as green, yellow or red.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-202"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-202"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "259",
+              "guid": "ed123888-a29b-4559-a184-b1ab5d858db1",
+              "text": "<p>The app shall show medical details only to medical staff, the manager and the player. The board sees only if a player is available or not.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-202",
+                  "CHB-285"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-202",
+                      "CHB-285"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "260",
+              "guid": "2fb5c18d-756a-4ea1-a06a-08e08f408b76",
+              "text": "<p>The app shall accept a CSV file of training data from GPS vests.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-202"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-202"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "261",
+          "guid": "8c68e561-efb5-4bf1-98fb-fc82b55732b0",
+          "heading": "FR-6: Team Announcements and Chat",
+          "children": [
+            {
+              "id": "262",
+              "guid": "b80f5fd0-69fa-45e9-9d58-640a2223d591",
+              "text": "<p>The app shall let the manager and coaches send a message to the whole squad, to a group such as the defenders, or to one player.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-205"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-205"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "263",
+              "guid": "53c98bc1-67de-4183-9343-a5d6a17b0d44",
+              "text": "<p>The app shall send a push notification for each new message.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-205"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-205"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "264",
+              "guid": "d66cead9-0068-4a95-bdf7-c05914c1ddcd",
+              "text": "<p>The app shall show the sender who has read the message.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-205"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-205"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "265",
+              "guid": "21a28b03-ead3-4428-a49b-1e17adedc8c4",
+              "text": "<p>The app shall allow images and files up to 10 MB in messages.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-205"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-205"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "266",
+              "guid": "4d15a284-9a61-4ffd-a923-da0bf72a0eaa",
+              "text": "<p>The app shall never show team messages to fans.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-205",
+                  "CHB-284"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-205",
+                      "CHB-284"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "267",
+          "guid": "af525556-6f59-4264-af3f-6887ebc94a38",
+          "heading": "FR-7: Board Dashboard",
+          "children": [
+            {
+              "id": "268",
+              "guid": "54f54197-af01-4a36-a9c2-b5f9532d0a2d",
+              "text": "<p>The app shall show results, league position, next fixtures, squad availability, budget against plan, and contracts ending in the next 12 months.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-206"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-206"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "269",
+              "guid": "cab00694-3ba2-4451-8ed1-a8a35673b367",
+              "text": "<p>The app shall update the numbers within 5 minutes of staff changing the data.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-206",
+                  "CHB-286"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-206",
+                      "CHB-286"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "270",
+              "guid": "0a6b974e-c61c-47c2-bfd4-1091a3c86c60",
+              "text": "<p>The app shall let the board export a monthly report as a PDF.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-206"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-206"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "271",
+              "guid": "7afc6892-4033-4ed2-9cdc-43961005834c",
+              "text": "<p>The app shall let the finance admin enter budget numbers by hand or with a CSV file.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-206"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-206"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "272",
+              "guid": "254f1efb-b664-4c4b-a2e0-6f1231dd3c62",
+              "text": "<p>The app shall make the board view read-only in Version 1.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-206"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-206"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "273",
+          "guid": "dc99341e-1bc3-4329-b952-6aea64bafe72",
+          "heading": "FR-8: Fan Home",
+          "children": [
+            {
+              "id": "274",
+              "guid": "cd4f849f-336a-4ace-9ce9-603d9d751e9e",
+              "text": "<p>The app shall show club news, fixtures, results and the league table.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-208"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-208"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "275",
+              "guid": "b61e24c5-3d16-4f86-83cf-acedafa99bc2",
+              "text": "<p>The app shall show live scores and key events (goals and cards) within 30 seconds during matches.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-208",
+                  "CHB-286"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-208",
+                      "CHB-286"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "276",
+              "guid": "3c958270-66b9-4f5a-9f47-23bac4e10a45",
+              "text": "<p>The app shall let fans choose which notifications they get, such as goals, news or line-ups.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-208"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-208"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "277",
+              "guid": "b2165d31-4b81-4ce6-9702-f8a84876c1e7",
+              "text": "<p>The app shall only show news that the club media team has approved.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-208"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-208"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "278",
+          "guid": "e5aa1acc-7de0-432d-aea0-02a93b6b9819",
+          "heading": "FR-9: Match Highlights and Video Library",
+          "children": [
+            {
+              "id": "279",
+              "guid": "cd58d0d5-b27c-4312-b3d6-159328ecd193",
+              "text": "<p>The app shall let the media team upload clips with a title, match and date.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-209"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-209"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "280",
+              "guid": "199f578b-b4c6-4d5c-914b-b6e923475f9f",
+              "text": "<p>The app shall show highlights with the newest first and let fans search by match or player.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-209"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-209"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "281",
+              "guid": "ba698492-ba82-4751-8206-fe61398e32ab",
+              "text": "<p>The app shall start a video within 3 seconds and change the quality to fit the user’s internet speed.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-209",
+                  "CHB-286"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-209",
+                      "CHB-286"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            },
+            {
+              "id": "282",
+              "guid": "96bfc0ff-98dd-4089-b563-b8bcc2279852",
+              "text": "<p>The app shall only show videos that the media team has approved and published.</p>",
+              "links": {
+                "satisfaction": [
+                  "CHB-209"
+                ]
+              },
+              "history": [
+                {
+                  "addedLink": {
+                    "target": [
+                      "CHB-209"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00762405@mytru.ca",
+                    "name": "T00762405"
+                  },
+                  "changedOn": "2026-12-08T21:51:23.435Z"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "283",
+      "guid": "be204f37-44fa-427f-91ac-68000e9f5cfa",
+      "heading": "Essential Quality Attributes",
+      "children": [
+        {
+          "id": "284",
+          "guid": "30965f12-4a6c-4f13-8fe5-0a59ddc977f4",
+          "text": "<p>Security: This is the most important one. Data is encrypted, access depends on role, staff use two-step login, and every action is logged. Line-ups and transfer plans must stay secret.</p>"
+        },
+        {
+          "id": "285",
+          "guid": "24fda735-6ad2-4a76-8721-c21c126b9a5e",
+          "text": "<p>Privacy: Player health data is shown only to people who need it, and the app follows data protection laws like the GDPR [9].</p>"
+        },
+        {
+          "id": "286",
+          "guid": "afeb8828-2a6f-4736-8eba-5a55b8fe587d",
+          "text": "<p>Performance: Screens open in under 2 seconds, live scores arrive within 30 seconds, and videos start within 3 seconds.</p>"
+        },
+        {
+          "id": "287",
+          "guid": "1e910f98-4da0-4e43-8971-fdfc6c492301",
+          "text": "<p>Scalability: The app can handle at least 100,000 fans at the same time on match day.</p>"
+        },
+        {
+          "id": "288",
+          "guid": "d0de896d-f14b-4c4d-9c22-d84e48529e3d",
+          "text": "<p>Availability: The app is available at least 99.9% of the time on match days.</p>"
+        },
+        {
+          "id": "289",
+          "guid": "a4df42fd-0898-4fc4-9f35-e67601fcc1b3",
+          "text": "<p>Reliability: No data is lost, and staff and players can work offline and sync later.</p>"
+        },
+        {
+          "id": "290",
+          "guid": "ad37d4d5-624a-4b31-b172-9aa4f3b75e71",
+          "text": "<p>Usability: Each role is easy to learn. A manager can set a line-up in under 5 minutes, a player can finish the health check in under 1 minute, and the buttons are big enough to use at the training ground.</p>"
+        },
+        {
+          "id": "291",
+          "guid": "c5ea7548-467d-4ea3-98c6-4e81a13f5f52",
+          "text": "<p>Compatibility: The app works on the iOS, Android and browser versions listed above, and on different screen sizes.</p>"
+        },
+        {
+          "id": "292",
+          "guid": "04d7bc4f-f3cb-4f04-b0a7-b5db9bdbe162",
+          "text": "<p>Maintainability: The code is split into parts, so new roles, features, languages and clubs can be added easily.</p>"
+        }
+      ]
+    },
+    {
+      "id": "293",
+      "guid": "73fb65d1-07ba-4e8a-8e19-010274dd3bbd",
+      "heading": "References",
+      "children": [
+        {
+          "id": "294",
+          "guid": "6e4a5203-fc67-4f44-933e-5c87385943b7",
+          "text": "<p>[1] Manchester United, “The Manchester United App,” ManUtd.com. [Online]. Available: https://www.manutd.com/official-app</p>"
+        },
+        {
+          "id": "295",
+          "guid": "b76d3a06-b26f-4685-b8f0-a65bc682566b",
+          "text": "<p>[2] Hudl, “Football video analysis software,” Hudl. [Online]. Available: https://www.hudl.com/sports/football</p>"
+        },
+        {
+          "id": "296",
+          "guid": "2f340137-a565-4417-8ede-68c89b56b062",
+          "text": "<p>[3] Catapult, “Wearable technology in sports,” Catapult Sports. [Online]. Available: https://www.catapult.com/blog/wearable-technology-in-sports</p>"
+        },
+        {
+          "id": "297",
+          "guid": "90582312-0f30-4087-82c7-8ef2368d8606",
+          "text": "<p>[4] STATSports, “Why do athletes wear GPS trackers?” STATSports. [Online]. Available: https://statsports.com/the-locker/why-do-athletes-wear-gps-trackers</p>"
+        },
+        {
+          "id": "298",
+          "guid": "7b8df951-3b5d-4aa9-8397-35dafbefa22e",
+          "text": "<p>[5] Kitman Labs, “iP: Intelligence Platform,” Kitman Labs. [Online]. Available: https://www.kitmanlabs.com/platform/</p>"
+        },
+        {
+          "id": "299",
+          "guid": "fa8f8a51-eec7-4d1a-9150-e5a128873cf3",
+          "text": "<p>[6] TeamSnap, “TeamSnap: Sports team and club management,” TeamSnap. [Online]. Available: https://www.teamsnap.com/</p>"
+        },
+        {
+          "id": "300",
+          "guid": "11192dca-f947-43dd-ba4b-e052a5243980",
+          "text": "<p>[7] OneFootball GmbH, “OneFootball: Football Scores,” Apple App Store. [Online]. Available: https://apps.apple.com/gb/app/onefootball-football-scores/id382002079</p>"
+        },
+        {
+          "id": "301",
+          "guid": "696c88f7-e2bd-4a87-aaa5-a6c5f653093a",
+          "text": "<p>[8] FotMob AS, “FotMob - Soccer Live Scores,” Apple App Store. [Online]. Available: https://apps.apple.com/app/id488575683</p>"
+        },
+        {
+          "id": "302",
+          "guid": "25319fd9-2de6-4bc8-a543-167a9ec2af61",
+          "text": "<p>[9] European Parliament and Council of the European Union, “Regulation (EU) 2016/679 of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation),” Official Journal of the European Union, vol. L 119, pp. 1–88, May 4, 2016. [Online]. Available: https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng</p>"
+        },
+        {
+          "id": "303",
+          "guid": "acefdc55-7ace-4d32-bb96-f8829c06ad05",
+          "text": "<p>[10] Apple Inc., “App Store Small Business Program,” Apple Developer. [Online]. Available: https://developer.apple.com/app-store/small-business-program/</p>"
+        },
+        {
+          "id": "304",
+          "guid": "fc244404-c51c-47a1-8ad7-c723fea09d02",
+          "text": "<p>[11] Google, “Service fees,” Play Console Help. [Online]. Available: https://support.google.com/googleplay/android-developer/answer/112622</p>"
+        }
+      ]
+    }
+  ],
+  "attributes": {
+  },
+  "templateColumns": {
+    "6bee87ae-663e-4ecf-9e88-40113b438ea5": {
+      "label": "Satisfies",
+      "template": "<!-- level 1 begin -->\n{{#if (hasInlinks \"satisfaction\")}}\n  <ul>\n{{/if}}\n{{#eachInlinkWith type=\"satisfaction\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachInlinkWith}}\n{{#if (hasInlinks \"satisfaction\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    }
+  },
+  "views": {
+    "Primary": {
+      "columns": [
+        {
+          "columnId": "id",
+          "width": 65
+        },
+        {
+          "columnId": "description",
+          "width": 500
+        }
+      ],
+      "default": true
+    }
+  },
+  "metadata": {
+    "format": "2.22"
+  }
+}
